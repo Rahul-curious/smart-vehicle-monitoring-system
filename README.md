@@ -1,4 +1,4 @@
-# Real Time Vehicle Tracking Device
+# Smart Vehicle Monitoring & Diagnostics System 🚗
 
 Here is the <a href="https://abhyuday-bbd.000webhostapp.com/login_track.php" target="_blank"> live demo</a> of I made.
 <br>
@@ -10,7 +10,8 @@ password : password
 
 
 # Overview
-It is an open source GPS tracking system. This project contains a C/C++ based Hardware support with a REST API backed database for storing location corrdinates and an Web Interface for Interaction. 
+A real-time vehicle monitoring system that simulates automotive diagnostics using sensor data such as temperature, speed, and fuel levels. The system processes incoming data, detects anomalies, and generates alerts—representing real-world automotive and industrial monitoring solutions.This project extends a GPS tracking system into a **vehicle diagnostics and monitoring platform**. It integrates hardware, backend APIs, and a web interface to simulate how modern vehicles are monitored in real-world environments.
+
 
 # Gallery
 ## Hardware
@@ -23,18 +24,38 @@ It is an open source GPS tracking system. This project contains a C/C++ based Ha
 ## Cirduit Doagram
 ![Circuit Diagram](Circuit.png)
 
-# Features
-### Some of the features include
-- Real-time GPS Tracking
-- Time based location history
-- Geofencing Functionality
-- Account and device management
+## ⚙️ Key Features
+
+- Real-time vehicle tracking (GPS-based)
+- Vehicle sensor simulation (temperature, speed, fuel level)
+- Fault detection and anomaly alerts (engine overheating, low fuel)
+- Time-based location history and monitoring
+- Backend system for data processing and analysis
+- REST API for communication between hardware and server
+- Web dashboard for visualization
+## 🧠 System Design
+
+The system follows a real-world automotive monitoring workflow:
+
+1. Vehicle hardware sends real-time data (location + sensor values)
+2. Backend system processes incoming data streams
+3. Diagnostic logic detects abnormal conditions
+4. Alerts are generated for critical events
+5. Data is stored for analysis and visualization
+
+---
+
+## 🛠️ Tech Stack
+
+- **C/C++** – Hardware-level programming
+- **Python / Backend APIs** – Data processing and system logic
+- **REST API** – Communication between components
+- **Database** – Storage of tracking and diagnostic data
+- **Web Interface** – Monitoring dashboard
+
+
 
 
 ## 🚀 About Me
 I'm an Enthusiastic Engineer
 
-## 🔗 Links
-[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://github.com/rohitkrtiwari)
-
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohitkrtiwari/)
